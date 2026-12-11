@@ -1,0 +1,9 @@
+Google Maps can see a traffic jam before you ever get there.
+So how does it know?
+See, it's watching your phone.
+Every phone with Maps open quietly sends back where it is and how fast it's moving.
+One phone crawling along at 5 miles an hour means nothing — maybe they just pulled over for coffee.
+But when hundreds of phones on the same stretch of highway all drop from 65 to 15 at the same time, that's a jam, and the road turns red.
+And here's the crazy part: in Berlin, one artist put 99 phones in a little wagon and slowly walked it down an empty street.
+Google Maps turned that street red, and cars started rerouting around a traffic jam that didn't exist.
+So next time your road turns red, look around — you're not stuck in... you are the traffic.

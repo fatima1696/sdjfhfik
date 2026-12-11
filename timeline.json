@@ -1,0 +1,841 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 1278,
+  "durationSec": 42.6,
+  "shots": [
+    {
+      "id": 1,
+      "sceneId": "highway_jam",
+      "startSec": 0.0,
+      "endSec": 3.2,
+      "label": "Aerial Highway Traffic Jam",
+      "startFrame": 0,
+      "endFrame": 96
+    },
+    {
+      "id": 2,
+      "sceneId": "phone_hud_hook",
+      "startSec": 3.2,
+      "endSec": 4.45,
+      "label": "Dashboard Phone Nav HUD",
+      "startFrame": 96,
+      "endFrame": 134
+    },
+    {
+      "id": 3,
+      "sceneId": "phone_watching",
+      "startSec": 4.45,
+      "endSec": 6.3,
+      "label": "GPS Satellite Watching Phone",
+      "startFrame": 134,
+      "endFrame": 189
+    },
+    {
+      "id": 4,
+      "sceneId": "city_telemetry",
+      "startSec": 6.3,
+      "endSec": 10.67,
+      "label": "City-Wide Phone Data Pings",
+      "startFrame": 189,
+      "endFrame": 320
+    },
+    {
+      "id": 5,
+      "sceneId": "single_car_5mph",
+      "startSec": 10.67,
+      "endSec": 14.0,
+      "label": "Single Car Crawling 5 MPH",
+      "startFrame": 320,
+      "endFrame": 420
+    },
+    {
+      "id": 6,
+      "sceneId": "coffee_pullover",
+      "startSec": 14.0,
+      "endSec": 16.1,
+      "label": "Cozy Coffee Shop Pull-Over",
+      "startFrame": 420,
+      "endFrame": 483
+    },
+    {
+      "id": 7,
+      "sceneId": "highway_speed_drop",
+      "startSec": 16.1,
+      "endSec": 21.7,
+      "label": "Hundreds Drop 65 to 15 MPH",
+      "startFrame": 483,
+      "endFrame": 651
+    },
+    {
+      "id": 8,
+      "sceneId": "road_turns_red",
+      "startSec": 21.7,
+      "endSec": 24.22,
+      "label": "Isometric Map Turns Red",
+      "startFrame": 651,
+      "endFrame": 727
+    },
+    {
+      "id": 9,
+      "sceneId": "berlin_intro",
+      "startSec": 24.22,
+      "endSec": 26.72,
+      "label": "Berlin Street & TV Tower",
+      "startFrame": 727,
+      "endFrame": 802
+    },
+    {
+      "id": 10,
+      "sceneId": "wagon_99_phones",
+      "startSec": 26.72,
+      "endSec": 31.52,
+      "label": "Wagon With 99 Glowing Phones",
+      "startFrame": 802,
+      "endFrame": 946
+    },
+    {
+      "id": 11,
+      "sceneId": "ghost_jam_street",
+      "startSec": 31.52,
+      "endSec": 33.58,
+      "label": "Empty Street Turns Red",
+      "startFrame": 946,
+      "endFrame": 1007
+    },
+    {
+      "id": 12,
+      "sceneId": "cars_rerouting",
+      "startSec": 33.58,
+      "endSec": 37.2,
+      "label": "Cars Rerouting Around Fake Jam",
+      "startFrame": 1007,
+      "endFrame": 1116
+    },
+    {
+      "id": 13,
+      "sceneId": "driver_look_around",
+      "startSec": 37.2,
+      "endSec": 39.92,
+      "label": "Driver POV Brake Lights",
+      "startFrame": 1116,
+      "endFrame": 1198
+    },
+    {
+      "id": 14,
+      "sceneId": "you_are_the_traffic",
+      "startSec": 39.92,
+      "endSec": 42.6,
+      "label": "Pull-Back River of Phone Nodes",
+      "startFrame": 1198,
+      "endFrame": 1278
+    }
+  ],
+  "subtitles": [
+    {
+      "startSec": 0.1,
+      "endSec": 0.784,
+      "words": [
+        "Google",
+        "Maps"
+      ]
+    },
+    {
+      "startSec": 0.784,
+      "endSec": 1.1142,
+      "words": [
+        "can",
+        "see"
+      ]
+    },
+    {
+      "startSec": 1.1142,
+      "endSec": 1.6448,
+      "words": [
+        "a",
+        "traffic"
+      ]
+    },
+    {
+      "startSec": 1.6448,
+      "endSec": 2.2698,
+      "words": [
+        "jam",
+        "before"
+      ]
+    },
+    {
+      "startSec": 2.2698,
+      "endSec": 2.5764,
+      "words": [
+        "you",
+        "ever"
+      ]
+    },
+    {
+      "startSec": 2.5764,
+      "endSec": 3.0727,
+      "words": [
+        "get",
+        "there"
+      ]
+    },
+    {
+      "startSec": 3.3519,
+      "endSec": 3.7528,
+      "words": [
+        "So",
+        "how"
+      ]
+    },
+    {
+      "startSec": 3.7528,
+      "endSec": 3.9651,
+      "words": [
+        "does",
+        "it"
+      ]
+    },
+    {
+      "startSec": 3.9651,
+      "endSec": 4.2963,
+      "words": [
+        "know"
+      ]
+    },
+    {
+      "startSec": 4.5783,
+      "endSec": 5.062799999999999,
+      "words": [
+        "See"
+      ]
+    },
+    {
+      "startSec": 5.2151,
+      "endSec": 5.6396,
+      "words": [
+        "it's",
+        "watching"
+      ]
+    },
+    {
+      "startSec": 5.6396,
+      "endSec": 6.1713,
+      "words": [
+        "your",
+        "phone"
+      ]
+    },
+    {
+      "startSec": 6.4533,
+      "endSec": 7.0547,
+      "words": [
+        "Every",
+        "phone"
+      ]
+    },
+    {
+      "startSec": 7.0547,
+      "endSec": 7.5028,
+      "words": [
+        "with",
+        "Maps"
+      ]
+    },
+    {
+      "startSec": 7.5028,
+      "endSec": 8.1986,
+      "words": [
+        "open",
+        "quietly"
+      ]
+    },
+    {
+      "startSec": 8.1986,
+      "endSec": 8.8118,
+      "words": [
+        "sends",
+        "back"
+      ]
+    },
+    {
+      "startSec": 8.8118,
+      "endSec": 9.0122,
+      "words": [
+        "where",
+        "it"
+      ]
+    },
+    {
+      "startSec": 9.0122,
+      "endSec": 9.4132,
+      "words": [
+        "is",
+        "and"
+      ]
+    },
+    {
+      "startSec": 9.4132,
+      "endSec": 9.9675,
+      "words": [
+        "how",
+        "fast"
+      ]
+    },
+    {
+      "startSec": 9.9675,
+      "endSec": 10.558100000000001,
+      "words": [
+        "it's",
+        "moving"
+      ]
+    },
+    {
+      "startSec": 10.8401,
+      "endSec": 11.3472,
+      "words": [
+        "One",
+        "phone"
+      ]
+    },
+    {
+      "startSec": 11.3472,
+      "endSec": 12.0075,
+      "words": [
+        "crawling",
+        "along"
+      ]
+    },
+    {
+      "startSec": 12.0075,
+      "endSec": 12.7269,
+      "words": [
+        "at",
+        "5 miles"
+      ]
+    },
+    {
+      "startSec": 12.7269,
+      "endSec": 13.116,
+      "words": [
+        "an",
+        "hour"
+      ]
+    },
+    {
+      "startSec": 13.116,
+      "endSec": 13.919,
+      "words": [
+        "means",
+        "nothing"
+      ]
+    },
+    {
+      "startSec": 14.1892,
+      "endSec": 14.5193,
+      "words": [
+        "maybe",
+        "they"
+      ]
+    },
+    {
+      "startSec": 14.5193,
+      "endSec": 15.0736,
+      "words": [
+        "just",
+        "pulled"
+      ]
+    },
+    {
+      "startSec": 15.0736,
+      "endSec": 15.4627,
+      "words": [
+        "over",
+        "for"
+      ]
+    },
+    {
+      "startSec": 15.4627,
+      "endSec": 15.982700000000001,
+      "words": [
+        "coffee"
+      ]
+    },
+    {
+      "startSec": 16.2646,
+      "endSec": 16.5358,
+      "words": [
+        "But",
+        "when"
+      ]
+    },
+    {
+      "startSec": 16.5358,
+      "endSec": 16.9486,
+      "words": [
+        "hundreds",
+        "of"
+      ]
+    },
+    {
+      "startSec": 16.9486,
+      "endSec": 17.3967,
+      "words": [
+        "phones",
+        "on"
+      ]
+    },
+    {
+      "startSec": 17.3967,
+      "endSec": 17.7976,
+      "words": [
+        "the",
+        "same"
+      ]
+    },
+    {
+      "startSec": 17.7976,
+      "endSec": 18.1868,
+      "words": [
+        "stretch",
+        "of"
+      ]
+    },
+    {
+      "startSec": 18.1868,
+      "endSec": 18.9061,
+      "words": [
+        "highway",
+        "all"
+      ]
+    },
+    {
+      "startSec": 18.9061,
+      "endSec": 19.3778,
+      "words": [
+        "drop",
+        "from"
+      ]
+    },
+    {
+      "startSec": 19.3778,
+      "endSec": 20.2387,
+      "words": [
+        "65",
+        "to"
+      ]
+    },
+    {
+      "startSec": 20.2387,
+      "endSec": 20.8165,
+      "words": [
+        "15",
+        "at"
+      ]
+    },
+    {
+      "startSec": 20.8165,
+      "endSec": 21.2293,
+      "words": [
+        "the",
+        "same"
+      ]
+    },
+    {
+      "startSec": 21.2293,
+      "endSec": 21.6312,
+      "words": [
+        "time"
+      ]
+    },
+    {
+      "startSec": 21.8425,
+      "endSec": 22.0547,
+      "words": [
+        "that's",
+        "a"
+      ]
+    },
+    {
+      "startSec": 22.0547,
+      "endSec": 22.492099999999997,
+      "words": [
+        "jam"
+      ]
+    },
+    {
+      "startSec": 22.8212,
+      "endSec": 22.9863,
+      "words": [
+        "and",
+        "the"
+      ]
+    },
+    {
+      "startSec": 22.9863,
+      "endSec": 23.7293,
+      "words": [
+        "road",
+        "turns"
+      ]
+    },
+    {
+      "startSec": 23.7293,
+      "endSec": 24.107699999999998,
+      "words": [
+        "red"
+      ]
+    },
+    {
+      "startSec": 24.3896,
+      "endSec": 24.8142,
+      "words": [
+        "And",
+        "here's"
+      ]
+    },
+    {
+      "startSec": 24.8142,
+      "endSec": 25.333,
+      "words": [
+        "the",
+        "crazy"
+      ]
+    },
+    {
+      "startSec": 25.333,
+      "endSec": 25.6996,
+      "words": [
+        "part"
+      ]
+    },
+    {
+      "startSec": 25.958,
+      "endSec": 26.607699999999998,
+      "words": [
+        "in",
+        "Berlin"
+      ]
+    },
+    {
+      "startSec": 26.8896,
+      "endSec": 27.3967,
+      "words": [
+        "one",
+        "artist"
+      ]
+    },
+    {
+      "startSec": 27.3967,
+      "endSec": 28.116,
+      "words": [
+        "put",
+        "99"
+      ]
+    },
+    {
+      "startSec": 28.116,
+      "endSec": 28.576,
+      "words": [
+        "phones",
+        "in"
+      ]
+    },
+    {
+      "startSec": 28.576,
+      "endSec": 28.9297,
+      "words": [
+        "a",
+        "little"
+      ]
+    },
+    {
+      "startSec": 28.9297,
+      "endSec": 29.3907,
+      "words": [
+        "wagon"
+      ]
+    },
+    {
+      "startSec": 29.4958,
+      "endSec": 30.05,
+      "words": [
+        "and",
+        "slowly"
+      ]
+    },
+    {
+      "startSec": 30.05,
+      "endSec": 30.4274,
+      "words": [
+        "walked",
+        "it"
+      ]
+    },
+    {
+      "startSec": 30.4274,
+      "endSec": 30.7811,
+      "words": [
+        "down",
+        "an"
+      ]
+    },
+    {
+      "startSec": 30.7811,
+      "endSec": 31.4072,
+      "words": [
+        "empty",
+        "street"
+      ]
+    },
+    {
+      "startSec": 31.6892,
+      "endSec": 32.3731,
+      "words": [
+        "Google",
+        "Maps"
+      ]
+    },
+    {
+      "startSec": 32.3731,
+      "endSec": 32.7976,
+      "words": [
+        "turned",
+        "that"
+      ]
+    },
+    {
+      "startSec": 32.7976,
+      "endSec": 33.459,
+      "words": [
+        "street",
+        "red"
+      ]
+    },
+    {
+      "startSec": 33.741,
+      "endSec": 34.2245,
+      "words": [
+        "and",
+        "cars"
+      ]
+    },
+    {
+      "startSec": 34.2245,
+      "endSec": 35.0854,
+      "words": [
+        "started",
+        "rerouting"
+      ]
+    },
+    {
+      "startSec": 35.0854,
+      "endSec": 35.4038,
+      "words": [
+        "around",
+        "a"
+      ]
+    },
+    {
+      "startSec": 35.4038,
+      "endSec": 36.1703,
+      "words": [
+        "traffic",
+        "jam"
+      ]
+    },
+    {
+      "startSec": 36.1703,
+      "endSec": 36.524,
+      "words": [
+        "that",
+        "didn't"
+      ]
+    },
+    {
+      "startSec": 36.524,
+      "endSec": 37.0793,
+      "words": [
+        "exist"
+      ]
+    },
+    {
+      "startSec": 37.3613,
+      "endSec": 37.7858,
+      "words": [
+        "So",
+        "next"
+      ]
+    },
+    {
+      "startSec": 37.7858,
+      "endSec": 38.0689,
+      "words": [
+        "time",
+        "your"
+      ]
+    },
+    {
+      "startSec": 38.0689,
+      "endSec": 38.6821,
+      "words": [
+        "road",
+        "turns"
+      ]
+    },
+    {
+      "startSec": 38.6821,
+      "endSec": 39.0251,
+      "words": [
+        "red"
+      ]
+    },
+    {
+      "startSec": 39.2953,
+      "endSec": 39.827000000000005,
+      "words": [
+        "look",
+        "around"
+      ]
+    },
+    {
+      "startSec": 40.0618,
+      "endSec": 40.333,
+      "words": [
+        "you're",
+        "not"
+      ]
+    },
+    {
+      "startSec": 40.333,
+      "endSec": 40.8765,
+      "words": [
+        "stuck",
+        "in"
+      ]
+    },
+    {
+      "startSec": 41.1703,
+      "endSec": 41.3118,
+      "words": [
+        "you",
+        "are"
+      ]
+    },
+    {
+      "startSec": 41.3118,
+      "endSec": 41.949600000000004,
+      "words": [
+        "the",
+        "traffic"
+      ]
+    }
+  ],
+  "callouts": [
+    {
+      "startSec": 12.05,
+      "endSec": 13.7,
+      "text": "5 mph",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 19.3,
+      "endSec": 21.45,
+      "text": "65 \u2192 15 mph",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 25.95,
+      "endSec": 26.72,
+      "text": "Berlin",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 27.55,
+      "endSec": 29.35,
+      "text": "99 phones",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 35.35,
+      "endSec": 37.1,
+      "text": "0 real cars",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 41.15,
+      "endSec": 42.55,
+      "text": "you are the traffic",
+      "style": "StatYellow"
+    }
+  ],
+  "sfx": [
+    {
+      "atSec": 3.18,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -13,
+      "trigger": "Cut to dashboard phone"
+    },
+    {
+      "atSec": 5.3,
+      "file": "sfx/ping.wav",
+      "gainDb": -11,
+      "trigger": "Watching your phone GPS ping"
+    },
+    {
+      "atSec": 7.6,
+      "file": "sfx/ping.wav",
+      "gainDb": -13,
+      "trigger": "City telemetry ping"
+    },
+    {
+      "atSec": 12.05,
+      "file": "sfx/pop.wav",
+      "gainDb": -11,
+      "trigger": "5 MPH callout"
+    },
+    {
+      "atSec": 16.08,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -13,
+      "trigger": "Cut to highway speed drop"
+    },
+    {
+      "atSec": 22.0,
+      "file": "sfx/alert_red.wav",
+      "gainDb": -10,
+      "trigger": "Road turns red impact"
+    },
+    {
+      "atSec": 25.95,
+      "file": "sfx/pop.wav",
+      "gainDb": -11,
+      "trigger": "Berlin callout"
+    },
+    {
+      "atSec": 27.55,
+      "file": "sfx/pop.wav",
+      "gainDb": -10,
+      "trigger": "99 phones callout"
+    },
+    {
+      "atSec": 32.35,
+      "file": "sfx/alert_red.wav",
+      "gainDb": -11,
+      "trigger": "Berlin street turns red"
+    },
+    {
+      "atSec": 34.45,
+      "file": "sfx/reroute_chime.wav",
+      "gainDb": -10,
+      "trigger": "Cars start rerouting"
+    },
+    {
+      "atSec": 39.9,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -12,
+      "trigger": "Final pull-back reveal"
+    }
+  ]
+}

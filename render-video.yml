@@ -1,0 +1,109 @@
+name: Render Google Maps Traffic 3D Short
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  # Render 4 chunks IN PARALLEL across 4 separate GitHub runners (~4x faster!)
+  render-chunks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - id: 0
+            start: 0
+            end: 320
+          - id: 1
+            start: 320
+            end: 640
+          - id: 2
+            start: 640
+            end: 960
+          - id: 3
+            start: 960
+            end: 1278
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Three.js
+        run: npm install --no-audit --no-fund
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Render chunk ${{ matrix.id }} (frames ${{ matrix.start }}-${{ matrix.end }})
+        run: |
+          python render_video.py --fmt jpeg \
+            --start-frame ${{ matrix.start }} \
+            --end-frame ${{ matrix.end }} \
+            --chunk-out out/chunk_${{ matrix.id }}.mp4
+
+      - name: Upload chunk ${{ matrix.id }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.id }}
+          path: out/chunk_${{ matrix.id }}.mp4
+          retention-days: 1
+
+  # Stitch all 4 chunks, upscale cleanly to 1080x1920, burn Montserrat subtitles, and mux narration + SFX!
+  assemble:
+    needs: render-chunks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: out/chunks
+          merge-multiple: true
+
+      - name: Download Montserrat Fonts & Assemble Final 1080x1920 MP4
+        run: |
+          mkdir -p packaging/fonts
+          curl -fsSL -o packaging/fonts/Montserrat-ExtraBold.ttf "https://github.com/JulietaUla/Montserrat/raw/master/fonts/ttf/Montserrat-ExtraBold.ttf"
+          curl -fsSL -o packaging/fonts/Montserrat-Black.ttf "https://github.com/JulietaUla/Montserrat/raw/master/fonts/ttf/Montserrat-Black.ttf"
+
+          printf "file '%s'\n" \
+            "$PWD/out/chunks/chunk_0.mp4" \
+            "$PWD/out/chunks/chunk_1.mp4" \
+            "$PWD/out/chunks/chunk_2.mp4" \
+            "$PWD/out/chunks/chunk_3.mp4" > out/chunks/concat.txt
+
+          ffmpeg -y \
+            -f concat -safe 0 -i out/chunks/concat.txt \
+            -i audio/master.wav \
+            -vf "scale=1080:1920:flags=lanczos,ass=packaging/overlays.ass:fontsdir=packaging/fonts" \
+            -c:v libx264 -preset fast -crf 18 -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -shortest \
+            out/google_maps_traffic_9x16.mp4
+
+      - name: Upload final MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: google-maps-traffic-9x16
+          path: out/google_maps_traffic_9x16.mp4
+          retention-days: 14

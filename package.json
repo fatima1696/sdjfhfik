@@ -1,0 +1,9 @@
+{
+  "name": "google-maps-traffic-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "9:16 3D explainer short on how Google Maps detects traffic jams (Three.js + Playwright + FFmpeg + GitHub Actions)",
+  "dependencies": {
+    "three": "0.186.0"
+  }
+}

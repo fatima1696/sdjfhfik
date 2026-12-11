@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubMain,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H00141821,&H60000000,-1,0,0,0,100,100,0,0,1,4.5,0,2,70,70,760,1
+Style: StatOrange,Montserrat Black,86,&H0049BEF0,&H0049BEF0,&H00141821,&H80000000,-1,0,0,0,100,100,0,0,1,7,0,8,50,50,280,1
+Style: StatYellow,Montserrat Black,86,&H0049BEF0,&H0049BEF0,&H00141821,&H80000000,-1,0,0,0,100,100,0,0,1,7,0,8,50,50,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 1,0:00:12.05,0:00:13.70,StatYellow,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(1499,1649,\alpha&HFF&)}5 mph
+Dialogue: 1,0:00:19.30,0:00:21.45,StatOrange,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(1999,2149,\alpha&HFF&)}65 → 15 mph
+Dialogue: 1,0:00:25.95,0:00:26.72,StatYellow,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(619,769,\alpha&HFF&)}Berlin
+Dialogue: 1,0:00:27.55,0:00:29.35,StatOrange,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(1650,1800,\alpha&HFF&)}99 phones
+Dialogue: 1,0:00:35.35,0:00:37.10,StatOrange,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(1600,1750,\alpha&HFF&)}0 real cars
+Dialogue: 1,0:00:41.15,0:00:42.55,StatYellow,,0,0,0,,{\move(540,320,540,280,0,120)\t(0,120,\fscx106\fscy106)\t(120,220,\fscx100\fscy100)\t(1249,1399,\alpha&HFF&)}you are the traffic
+Dialogue: 0,0:00:00.10,0:00:00.78,SubMain,,0,0,0,,Google Maps
+Dialogue: 0,0:00:00.78,0:00:01.11,SubMain,,0,0,0,,can see
+Dialogue: 0,0:00:01.11,0:00:01.64,SubMain,,0,0,0,,a traffic
+Dialogue: 0,0:00:01.64,0:00:02.27,SubMain,,0,0,0,,jam before
+Dialogue: 0,0:00:02.27,0:00:02.58,SubMain,,0,0,0,,you ever
+Dialogue: 0,0:00:02.58,0:00:03.07,SubMain,,0,0,0,,get there
+Dialogue: 0,0:00:03.35,0:00:03.75,SubMain,,0,0,0,,so how
+Dialogue: 0,0:00:03.75,0:00:03.97,SubMain,,0,0,0,,does it
+Dialogue: 0,0:00:03.97,0:00:04.30,SubMain,,0,0,0,,know
+Dialogue: 0,0:00:04.58,0:00:05.06,SubMain,,0,0,0,,see
+Dialogue: 0,0:00:05.22,0:00:05.64,SubMain,,0,0,0,,it's watching
+Dialogue: 0,0:00:05.64,0:00:06.17,SubMain,,0,0,0,,your phone
+Dialogue: 0,0:00:06.45,0:00:07.05,SubMain,,0,0,0,,every phone
+Dialogue: 0,0:00:07.05,0:00:07.50,SubMain,,0,0,0,,with Maps
+Dialogue: 0,0:00:07.50,0:00:08.20,SubMain,,0,0,0,,open quietly
+Dialogue: 0,0:00:08.20,0:00:08.81,SubMain,,0,0,0,,sends back
+Dialogue: 0,0:00:08.81,0:00:09.01,SubMain,,0,0,0,,where it
+Dialogue: 0,0:00:09.01,0:00:09.41,SubMain,,0,0,0,,is and
+Dialogue: 0,0:00:09.41,0:00:09.97,SubMain,,0,0,0,,how fast
+Dialogue: 0,0:00:09.97,0:00:10.56,SubMain,,0,0,0,,it's moving
+Dialogue: 0,0:00:10.84,0:00:11.35,SubMain,,0,0,0,,one phone
+Dialogue: 0,0:00:11.35,0:00:12.01,SubMain,,0,0,0,,crawling along
+Dialogue: 0,0:00:12.01,0:00:12.73,SubMain,,0,0,0,,at 5 miles
+Dialogue: 0,0:00:12.73,0:00:13.12,SubMain,,0,0,0,,an hour
+Dialogue: 0,0:00:13.12,0:00:13.92,SubMain,,0,0,0,,means nothing
+Dialogue: 0,0:00:14.19,0:00:14.52,SubMain,,0,0,0,,maybe they
+Dialogue: 0,0:00:14.52,0:00:15.07,SubMain,,0,0,0,,just pulled
+Dialogue: 0,0:00:15.07,0:00:15.46,SubMain,,0,0,0,,over for
+Dialogue: 0,0:00:15.46,0:00:15.98,SubMain,,0,0,0,,coffee
+Dialogue: 0,0:00:16.26,0:00:16.54,SubMain,,0,0,0,,but when
+Dialogue: 0,0:00:16.54,0:00:16.95,SubMain,,0,0,0,,hundreds of
+Dialogue: 0,0:00:16.95,0:00:17.40,SubMain,,0,0,0,,phones on
+Dialogue: 0,0:00:17.40,0:00:17.80,SubMain,,0,0,0,,the same
+Dialogue: 0,0:00:17.80,0:00:18.19,SubMain,,0,0,0,,stretch of
+Dialogue: 0,0:00:18.19,0:00:18.91,SubMain,,0,0,0,,highway all
+Dialogue: 0,0:00:18.91,0:00:19.38,SubMain,,0,0,0,,drop from
+Dialogue: 0,0:00:19.38,0:00:20.24,SubMain,,0,0,0,,65 to
+Dialogue: 0,0:00:20.24,0:00:20.82,SubMain,,0,0,0,,15 at
+Dialogue: 0,0:00:20.82,0:00:21.23,SubMain,,0,0,0,,the same
+Dialogue: 0,0:00:21.23,0:00:21.63,SubMain,,0,0,0,,time
+Dialogue: 0,0:00:21.84,0:00:22.05,SubMain,,0,0,0,,that's a
+Dialogue: 0,0:00:22.05,0:00:22.49,SubMain,,0,0,0,,jam
+Dialogue: 0,0:00:22.82,0:00:22.99,SubMain,,0,0,0,,and the
+Dialogue: 0,0:00:22.99,0:00:23.73,SubMain,,0,0,0,,road turns
+Dialogue: 0,0:00:23.73,0:00:24.11,SubMain,,0,0,0,,red
+Dialogue: 0,0:00:24.39,0:00:24.81,SubMain,,0,0,0,,and here's
+Dialogue: 0,0:00:24.81,0:00:25.33,SubMain,,0,0,0,,the crazy
+Dialogue: 0,0:00:25.33,0:00:25.70,SubMain,,0,0,0,,part
+Dialogue: 0,0:00:25.96,0:00:26.61,SubMain,,0,0,0,,in Berlin
+Dialogue: 0,0:00:26.89,0:00:27.40,SubMain,,0,0,0,,one artist
+Dialogue: 0,0:00:27.40,0:00:28.12,SubMain,,0,0,0,,put 99
+Dialogue: 0,0:00:28.12,0:00:28.58,SubMain,,0,0,0,,phones in
+Dialogue: 0,0:00:28.58,0:00:28.93,SubMain,,0,0,0,,a little
+Dialogue: 0,0:00:28.93,0:00:29.39,SubMain,,0,0,0,,wagon
+Dialogue: 0,0:00:29.50,0:00:30.05,SubMain,,0,0,0,,and slowly
+Dialogue: 0,0:00:30.05,0:00:30.43,SubMain,,0,0,0,,walked it
+Dialogue: 0,0:00:30.43,0:00:30.78,SubMain,,0,0,0,,down an
+Dialogue: 0,0:00:30.78,0:00:31.41,SubMain,,0,0,0,,empty street
+Dialogue: 0,0:00:31.69,0:00:32.37,SubMain,,0,0,0,,Google Maps
+Dialogue: 0,0:00:32.37,0:00:32.80,SubMain,,0,0,0,,turned that
+Dialogue: 0,0:00:32.80,0:00:33.46,SubMain,,0,0,0,,street red
+Dialogue: 0,0:00:33.74,0:00:34.22,SubMain,,0,0,0,,and cars
+Dialogue: 0,0:00:34.22,0:00:35.09,SubMain,,0,0,0,,started rerouting
+Dialogue: 0,0:00:35.09,0:00:35.40,SubMain,,0,0,0,,around a
+Dialogue: 0,0:00:35.40,0:00:36.17,SubMain,,0,0,0,,traffic jam
+Dialogue: 0,0:00:36.17,0:00:36.52,SubMain,,0,0,0,,that didn't
+Dialogue: 0,0:00:36.52,0:00:37.08,SubMain,,0,0,0,,exist
+Dialogue: 0,0:00:37.36,0:00:37.79,SubMain,,0,0,0,,so next
+Dialogue: 0,0:00:37.79,0:00:38.07,SubMain,,0,0,0,,time your
+Dialogue: 0,0:00:38.07,0:00:38.68,SubMain,,0,0,0,,road turns
+Dialogue: 0,0:00:38.68,0:00:39.03,SubMain,,0,0,0,,red
+Dialogue: 0,0:00:39.30,0:00:39.83,SubMain,,0,0,0,,look around
+Dialogue: 0,0:00:40.06,0:00:40.33,SubMain,,0,0,0,,you're not
+Dialogue: 0,0:00:40.33,0:00:40.88,SubMain,,0,0,0,,stuck in
+Dialogue: 0,0:00:41.17,0:00:41.31,SubMain,,0,0,0,,you are
+Dialogue: 0,0:00:41.31,0:00:41.95,SubMain,,0,0,0,,the traffic
