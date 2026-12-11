@@ -101,8 +101,10 @@ def main() -> None:
                 viewport={"width": RENDER_W, "height": RENDER_H},
                 device_scale_factor=1,
             )
+            page.on("pageerror", lambda err: print("PAGE ERROR:", err, flush=True))
+            page.on("console", lambda msg: print("CONSOLE ERROR:", msg.text, flush=True) if msg.type == "error" else None)
             page.goto(f"http://127.0.0.1:{port}/index.html")
-            page.wait_for_function("() => window.__SCENE_READY__ === true", timeout=45000)
+            page.wait_for_function("() => window.__SCENE_READY__ === true", timeout=60000)
 
             print(
                 f"Rendering frames [{start_f}..{end_f - 1}] ({count} frames, {RENDER_W}x{RENDER_H}) -> {out_path}",
